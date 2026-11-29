@@ -1,0 +1,3 @@
+path,label,group
+healthy/recording01.wav,healthy,session001
+fault_A/recording02.wav,documented_fault_A,session002
